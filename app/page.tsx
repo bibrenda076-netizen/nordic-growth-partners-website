@@ -245,27 +245,26 @@ export default function Home() {
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
             {[
-              "Market Research Report",
-              "Lead Intelligence Report",
-              "Qualified Prospect List",
-              "CRM-ready Spreadsheet",
-              "Market Expansion Analysis",
-              "Buyer Profile",
-            ].map((item) => (
-              <div
-                key={item}
+  { title: "Market Research Report", image: "/market-research-report.jpg" },
+  { title: "Lead Intelligence Report", image: "/lead-intelligence-report.jpg" },
+  { title: "Qualified Prospect List", image: "/lead-intelligence-report.jpg" },
+  { title: "CRM-ready Spreadsheet", image: "/ai-business-development.jpg" },
+  { title: "Market Expansion Analysis", image: "/market-expansion-blueprint.jpg" },
+  { title: "Buyer Profile", image: "/ai-business-development.jpg" },
+].map((item, index) => (
+  <div
+    key={`${item.title}-${index}`}
                 className="group bg-white p-8 rounded-2xl border border-[#EDEBE6] hover:border-[#C9A227]/40 transition-all duration-300 hover:-translate-y-1"
               >
-                <div className="h-28 mb-7 rounded-xl bg-gradient-to-br from-[#F5F4F0] to-[#EDEBE6] flex items-center justify-center overflow-hidden">
-                  <div className="w-16 h-20 bg-white shadow-sm rounded border border-[#E8E6E1] flex flex-col items-center justify-center gap-1.5">
-                    <div className="w-8 h-1 bg-[#C9A227]/60 rounded-full" />
-                    <div className="w-10 h-1 bg-[#0B3D2E]/20 rounded-full" />
-                    <div className="w-7 h-1 bg-[#0B3D2E]/15 rounded-full" />
-                    <div className="w-9 h-1 bg-[#0B3D2E]/10 rounded-full" />
-                  </div>
-                </div>
+                <div className="h-40 mb-6 rounded-xl overflow-hidden bg-[#F5F4F0]">
+  <img
+    src={item.image}
+    alt={item.title}
+    className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+  />
+</div>
                 <h3 className="text-[16px] font-medium text-[#0B3D2E] tracking-tight">
-                  {item}
+                  {item.title}
                 </h3>
               </div>
             ))}
@@ -416,7 +415,7 @@ export default function Home() {
                 </li>
                 <li>
                   <a
-                    href="https://linkedin.com/company/nordic-growth-partners"
+                    href="https://www.linkedin.com/company/nordicgrowthpartners/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="hover:text-white transition-colors"
