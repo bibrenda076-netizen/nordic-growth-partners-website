@@ -10,6 +10,9 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Nordic Growth Partners",
   description: "Strategic growth partners for ambitious companies in the Nordic region.",
+  verification: {
+    google: "bMZz68nbwwk79YYR7A9wYQgoOs6UhTNEjFLRlCsiaak",
+  },
 };
 
 export default function RootLayout({
