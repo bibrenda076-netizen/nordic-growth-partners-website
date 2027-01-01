@@ -145,6 +145,19 @@ export default function Home() {
     </div>
   </div>
 </section>
+{/* CTA after Testimonials */}
+<section className="py-16 px-6 bg-[#0B3D2E] text-white text-center">
+  <div className="max-w-3xl mx-auto">
+    <h2 className="text-2xl font-light mb-4">Ready to see real shippers on your lanes?</h2>
+    <p className="text-white/75 mb-8">Request a free 4-account sample and judge the quality yourself.</p>
+    <a
+      href="#contact"
+      className="inline-flex items-center justify-center px-8 py-3.5 bg-white text-[#0B3D2E] text-sm tracking-wide rounded-full hover:bg-[#F5F5F0] transition-all"
+    >
+      Request Free Sample
+    </a>
+  </div>
+</section>
       {/* About */}
       <section id="about" className="py-24 px-6 bg-[#FAFAF8]">
         <div className="max-w-3xl mx-auto">
@@ -157,7 +170,66 @@ export default function Home() {
           </p>
         </div>
       </section>
-
+{/* Services */}
+<section id="services" className="py-24 px-6 bg-white">
+  <div className="max-w-5xl mx-auto">
+    <p className="text-[12px] uppercase tracking-[0.25em] text-[#C9A227] mb-5 text-center">Services</p>
+    <h2 className="text-[2rem] font-light text-[#0B3D2E] mb-12 text-center tracking-tight">
+      Verified shipper intelligence for freight forwarders
+    </h2>
+    <div className="grid md:grid-cols-3 gap-8">
+      <div className="bg-[#FAFAF8] p-7 rounded-2xl border border-[#EDEBE6]">
+        <h3 className="text-lg font-medium text-[#0B3D2E] mb-3">Lane-Matched Shipper Research</h3>
+        <p className="text-[#5C5C5C] leading-relaxed">
+          We identify mid-market shippers that actually move freight on your specific corridors across the UK, Ireland, Europe, and West Africa.
+        </p>
+      </div>
+      <div className="bg-[#FAFAF8] p-7 rounded-2xl border border-[#EDEBE6]">
+        <h3 className="text-lg font-medium text-[#0B3D2E] mb-3">Human-Verified Decision Makers</h3>
+        <p className="text-[#5C5C5C] leading-relaxed">
+          Every contact is manually verified. You receive real names, titles, and direct details of people who influence or own freight decisions.
+        </p>
+      </div>
+      <div className="bg-[#FAFAF8] p-7 rounded-2xl border border-[#EDEBE6]">
+        <h3 className="text-lg font-medium text-[#0B3D2E] mb-3">CRM-Ready Delivery</h3>
+        <p className="text-[#5C5C5C] leading-relaxed">
+          Accounts are delivered in clean Excel, CSV, or directly into HubSpot/Salesforce — structured and ready for your commercial team to use.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+{/* How It Works */}
+<section id="approach" className="py-24 px-6 bg-[#FAFAF8]">
+  <div className="max-w-5xl mx-auto">
+    <p className="text-[12px] uppercase tracking-[0.25em] text-[#C9A227] mb-5 text-center">Approach</p>
+    <h2 className="text-[2rem] font-light text-[#0B3D2E] mb-12 text-center tracking-tight">
+      How it works
+    </h2>
+    <div className="grid md:grid-cols-4 gap-8">
+      <div className="text-center">
+        <div className="w-12 h-12 mx-auto mb-5 rounded-full bg-[#0B3D2E] text-white flex items-center justify-center text-lg font-medium">1</div>
+        <h3 className="text-[#0B3D2E] font-medium mb-2">Share your lanes</h3>
+        <p className="text-[#5C5C5C] text-sm leading-relaxed">Tell us the corridors and ideal shipper profile you want to target.</p>
+      </div>
+      <div className="text-center">
+        <div className="w-12 h-12 mx-auto mb-5 rounded-full bg-[#0B3D2E] text-white flex items-center justify-center text-lg font-medium">2</div>
+        <h3 className="text-[#0B3D2E] font-medium mb-2">We research</h3>
+        <p className="text-[#5C5C5C] text-sm leading-relaxed">Our team finds and manually verifies mid-market shippers that match your lanes.</p>
+      </div>
+      <div className="text-center">
+        <div className="w-12 h-12 mx-auto mb-5 rounded-full bg-[#0B3D2E] text-white flex items-center justify-center text-lg font-medium">3</div>
+        <h3 className="text-[#0B3D2E] font-medium mb-2">Review sample</h3>
+        <p className="text-[#5C5C5C] text-sm leading-relaxed">You receive a free 4-account sample to judge the quality before deciding.</p>
+      </div>
+      <div className="text-center">
+        <div className="w-12 h-12 mx-auto mb-5 rounded-full bg-[#0B3D2E] text-white flex items-center justify-center text-lg font-medium">4</div>
+        <h3 className="text-[#0B3D2E] font-medium mb-2">Full delivery</h3>
+        <p className="text-[#5C5C5C] text-sm leading-relaxed">Approve the quality and receive your full set of verified accounts, CRM-ready.</p>
+      </div>
+    </div>
+  </div>
+</section>
       {/* Contact */}
       <section id="contact" className="py-28 px-6 bg-[#0B3D2E] text-white">
         <div className="max-w-3xl mx-auto text-center">
@@ -180,7 +252,20 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Footer remains largely the same — update the email links to festus@nordicgrowthpartners.eu */}
+      <footer className="py-12 px-6 bg-[#0B3D2E] text-white border-t border-white/10">
+  <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+    <div className="flex items-center gap-3">
+      <Image src="/logo.png" alt="Nordic Growth Partners" width={32} height={32} className="w-8 h-8" />
+      <span className="text-sm">Nordic Growth Partners</span>
+    </div>
+    <p className="text-sm text-white/60">
+      © {new Date().getFullYear()} Nordic Growth Partners. All rights reserved.
+    </p>
+    <a href="mailto:festus@nordicgrowthpartners.eu" className="text-sm text-white/80 hover:text-white">
+      festus@nordicgrowthpartners.eu
+    </a>
+  </div>
+</footer>
     </div>
   );
 }
