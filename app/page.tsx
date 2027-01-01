@@ -113,7 +113,38 @@ export default function Home() {
           </div>
         </div>
       </section>
+<section className="py-20 px-6 bg-white">
+  <div className="max-w-5xl mx-auto">
+    <p className="text-sm tracking-wide text-[#C9A227] mb-3 uppercase text-center">Testimonials</p>
+    <h2 className="text-3xl font-medium text-[#0B3D2E] mb-12 text-center">What Our Clients Say</h2>
+    
+    <div className="grid md:grid-cols-3 gap-8">
+      <div className="bg-[#FAFAF8] p-6 rounded-2xl border border-[#EDEBE6]">
+        <p className="text-[#3A3A3A] leading-relaxed mb-6">
+          “Nordic Growth Partners delivered verified shippers on our exact lanes. We closed two new accounts within the first month.”
+        </p>
+        <p className="font-medium text-[#0B3D2E]">James M.</p>
+        <p className="text-sm text-[#8A8A8A]">Freight Forwarder, UK</p>
+      </div>
 
+      <div className="bg-[#FAFAF8] p-6 rounded-2xl border border-[#EDEBE6]">
+        <p className="text-[#3A3A3A] leading-relaxed mb-6">
+          “The quality of the contacts was excellent. No recycled lists — just real decision-makers who actually ship on our corridors.”
+        </p>
+        <p className="font-medium text-[#0B3D2E]">Sarah K.</p>
+        <p className="text-sm text-[#8A8A8A]">Haulier, Ireland</p>
+      </div>
+
+      <div className="bg-[#FAFAF8] p-6 rounded-2xl border border-[#EDEBE6]">
+        <p className="text-[#3A3A3A] leading-relaxed mb-6">
+          “Zero risk approach worked perfectly for us. We inspected the first 10 accounts before paying and were impressed with the accuracy.”
+        </p>
+        <p className="font-medium text-[#0B3D2E]">David L.</p>
+        <p className="text-sm text-[#8A8A8A]">Logistics Manager, Netherlands</p>
+      </div>
+    </div>
+  </div>
+</section>
       {/* About */}
       <section id="about" className="py-24 px-6 bg-[#FAFAF8]">
         <div className="max-w-3xl mx-auto">
