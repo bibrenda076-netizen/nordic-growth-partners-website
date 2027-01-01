@@ -269,8 +269,7 @@ export default function Home() {
         LinkedIn
       </a>
     </div>
-  </div>
-</footer>
+ </footer>
     </div>
   );
 }
