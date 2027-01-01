@@ -235,7 +235,55 @@ export default function Home() {
           </div>
         </div>
       </section>
+{/* Sample Brief */}
+<section className="py-24 px-6 bg-white">
+  <div className="max-w-5xl mx-auto">
+    <p className="text-[12px] uppercase tracking-[0.25em] text-[#C9A227] mb-5 text-center">Sample Deliverable</p>
+    <h2 className="text-[2rem] font-light text-[#0B3D2E] mb-6 text-center tracking-tight">
+      What a verified brief looks like
+    </h2>
+    <p className="text-[17px] text-[#5C5C5C] leading-relaxed max-w-2xl mx-auto text-center mb-12">
+      This is the format of the lane-matched shipper intelligence we deliver. All company names and contacts shown here are placeholders. Real client briefs include verified decision-makers and direct details on your exact lanes.
+    </p>
 
+    <div className="rounded-xl overflow-hidden border border-[#EDEBE6] shadow-sm">
+      <Image
+        src="/sample-brief-1.jpg"
+        alt="Sample Lane-Matched Shipper Intelligence Brief"
+        width={1200}
+        height={700}
+        className="w-full h-auto"
+      />
+    </div>
+
+    <p className="text-[13px] text-[#8A8A8A] text-center mt-8">
+      Request a free 4-account sample to see the full quality on your corridors.
+    </p>
+  </div>
+</section>
+
+{/* Company Profile */}
+<section className="py-24 px-6 bg-[#FAFAF8]">
+  <div className="max-w-5xl mx-auto">
+    <p className="text-[12px] uppercase tracking-[0.25em] text-[#C9A227] mb-5 text-center">Overview</p>
+    <h2 className="text-[2rem] font-light text-[#0B3D2E] mb-6 text-center tracking-tight">
+      How we support European businesses
+    </h2>
+    <p className="text-[17px] text-[#5C5C5C] leading-relaxed max-w-2xl mx-auto text-center mb-12">
+      Research-first consulting across lead generation, market intelligence, and strategic growth for freight forwarders and ambitious European companies.
+    </p>
+
+    <div className="rounded-xl overflow-hidden border border-[#EDEBE6] shadow-sm">
+      <Image
+        src="/sample-brief-2.jpg"
+        alt="Nordic Growth Partners company overview and services"
+        width={1200}
+        height={700}
+        className="w-full h-auto"
+      />
+    </div>
+  </div>
+</section>
       {/* Contact */}
       <section id="contact" className="py-28 px-6 bg-[#0B3D2E] text-white">
         <div className="max-w-3xl mx-auto text-center">
