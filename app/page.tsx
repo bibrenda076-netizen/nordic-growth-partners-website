@@ -243,7 +243,9 @@ export default function Home() {
           <a
             href="mailto:festus@nordicgrowthpartners.eu"
             className="inline-flex items-center justify-center px-9 py-4 bg-white text-[#0B3D2E] text-[14px] tracking-wide rounded-full hover:bg-[#F5F5F0] transition-all duration-300 mb-6"
-          >
+          ><a href="mailto:festus@nordicgrowthpartners.eu" className="text-sm text-white/80 hover:text-white">
+  festus@nordicgrowthpartners.eu
+</a>
             festus@nordicgrowthpartners.eu
           </a>
           <p className="text-[13px] text-white/50">
