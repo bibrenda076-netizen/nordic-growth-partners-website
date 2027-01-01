@@ -101,7 +101,7 @@ export default function Home() {
               alt="Festus Ayanjong"
               width={192}
               height={192}
-              className="w-full h-full object-cover"
+              className="w-full h-full object-cover object-top"
             />
           </div>
           <div>
