@@ -240,21 +240,19 @@ export default function Home() {
           <p className="text-[17px] text-white/75 mb-10 leading-relaxed max-w-xl mx-auto">
             Tell us your lanes and ideal shipper profile. We’ll send four verified accounts so you can judge the quality firsthand.
           </p>
-          <a
-            href="mailto:festus@nordicgrowthpartners.eu"
-            className="inline-flex items-center justify-center px-9 py-4 bg-white text-[#0B3D2E] text-[14px] tracking-wide rounded-full hover:bg-[#F5F5F0] transition-all duration-300 mb-6"
-          ><a href="mailto:festus@nordicgrowthpartners.eu" className="text-sm text-white/80 hover:text-white">
+        <a
+  href="mailto:festus@nordicgrowthpartners.eu"
+  className="inline-flex items-center justify-center px-9 py-4 bg-white text-[#0B3D2E] text-[14px] tracking-wide rounded-full hover:bg-[#F5F5F0] transition-all duration-300 mb-6"
+>
   festus@nordicgrowthpartners.eu
 </a>
-            festus@nordicgrowthpartners.eu
-          </a>
           <p className="text-[13px] text-white/50">
             Serving businesses across the United Kingdom, Finland, Germany, and wider Europe
           </p>
         </div>
       </section>
 
-      <footer className="py-12 px-6 bg-[#0B3D2E] text-white border-t border-white/10">
+     <footer className="py-12 px-6 bg-[#0B3D2E] text-white border-t border-white/10">
   <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
     <div className="flex items-center gap-3">
       <Image src="/logo.png" alt="Nordic Growth Partners" width={32} height={32} className="w-8 h-8" />
@@ -263,11 +261,13 @@ export default function Home() {
     <p className="text-sm text-white/60">
       © {new Date().getFullYear()} Nordic Growth Partners. All rights reserved.
     </p>
-    <a href="mailto:festus@nordicgrowthpartners.eu" className="text-sm text-white/80 hover:text-white">
-      festus@nordicgrowthpartners.eu
-    </a>
+    <div className="flex items-center gap-6">
+      <a href="mailto:festus@nordicgrowthpartners.eu" className="text-sm text-white/80 hover:text-white">
+        festus@nordicgrowthpartners.eu
+      </a>
+      <a href="https://www.linkedin.com/company/nordicgrowthpartners/" target="_blank" rel="noopener noreferrer" className="text-sm text-white/80 hover:text-white">
+        LinkedIn
+      </a>
+    </div>
   </div>
 </footer>
-    </div>
-  );
-}
